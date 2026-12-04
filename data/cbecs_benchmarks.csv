@@ -1,0 +1,10 @@
+age_range,year_built_min,year_built_max,size_range,sqft_min,sqft_max,median_site_eui,source
+All offices,,,All sizes,,,80.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+Before 1960,,1959,All sizes,,,85.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+1960-1979,1960,1979,All sizes,,,88.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+1980-1999,1980,1999,All sizes,,,82.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+2000 or later,2000,,All sizes,,,72.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+All ages,,,"Under 50,000 sf",,49999,70.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+All ages,,,"50,000-200,000 sf",50000,199999,80.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+All ages,,,"200,000-500,000 sf",200000,499999,88.0,PLACEHOLDER - replace with EIA CBECS 2018 office value
+All ages,,,"Over 500,000 sf",500000,,95.0,PLACEHOLDER - replace with EIA CBECS 2018 office value

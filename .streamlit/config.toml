@@ -1,0 +1,12 @@
+# Streamlit look and feel: warm ivory, deep editorial blue, coral orange (see src/theme.py).
+[theme]
+base = "light"
+primaryColor = "#1f3a68"
+backgroundColor = "#faf6ee"
+secondaryBackgroundColor = "#f1ebde"
+textColor = "#1c2433"
+font = "sans serif"
+baseRadius = "medium"
+
+[client]
+toolbarMode = "minimal"   # hides developer menus from visitors

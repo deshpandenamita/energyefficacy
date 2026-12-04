@@ -1,0 +1,14 @@
+scenario_id,upgrade_category,upgrade_description,tool,site_EUI,electricity_kWh,gas_therms,percent_savings_vs_baseline
+BASE,baseline,"Baseline: 1980s office, code-minimum systems",DesignBuilder,85.0,1370000.0,38250.0,0.0
+ENV-1,envelope,Add R-20 continuous wall insulation,DesignBuilder,79.2,1356300.0,32900.0,6.9
+ENV-2,envelope,Upgrade roof insulation to R-40,DesignBuilder,82.2,1356300.0,35960.0,3.3
+WIN-1,windows,Triple-pane low-e windows (U-0.20),DesignBuilder,77.5,1328900.0,32130.0,8.9
+WIN-2,windows,Double-pane low-e windows (U-0.30),DesignBuilder,80.6,1342600.0,34810.0,5.2
+HVAC-1,HVAC,Replace boiler + chiller with air-source heat pumps,DesignBuilder,56.3,1561800.0,3060.0,33.7
+HVAC-2,HVAC,Condensing boiler (95% efficient),DesignBuilder,79.6,1370000.0,32900.0,6.3
+LTG-1,lighting,LED retrofit to 0.6 W/sf,DesignBuilder,78.1,1123400.0,39780.0,8.1
+LTG-2,lighting,Daylight dimming in perimeter zones,DesignBuilder,82.1,1274100.0,38630.0,3.4
+VEN-1,ventilation,Energy recovery ventilator (70% effective),DesignBuilder,77.8,1383700.0,30600.0,8.5
+VEN-2,ventilation,Demand-controlled ventilation (CO2 sensors),DesignBuilder,78.5,1315200.0,33660.0,7.6
+CTL-1,controls,Night and weekend temperature setbacks,DesignBuilder,78.4,1301500.0,34040.0,7.7
+CTL-2,controls,Building automation optimization,DesignBuilder,79.0,1260400.0,35960.0,7.1

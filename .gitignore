@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+# original downloads (scripts/fetch_berdo.py re-creates them; data/berdo.csv is what the app uses)
+data/raw/

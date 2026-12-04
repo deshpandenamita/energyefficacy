@@ -1,0 +1,18 @@
+# Install with:  pip install -r requirements.txt
+#
+# Versions are pinned. On Windows with Smart App Control turned on, the newest
+# pandas (3.x), pyarrow (19+), and fontTools' compiled parts were blocked;
+# these versions load fine.
+
+streamlit==1.67.0
+pandas==2.2.3
+numpy==2.5.4
+pyarrow==18.1.0
+plotly==7.1.0
+openai==3.49.0
+fpdf2==2.9.0
+openpyxl==3.1.5   # reads the BERDO Excel download
+
+# Build fontTools (used by fpdf2) as pure Python, so no compiled DLLs are needed.
+--no-binary fonttools
+fonttools==4.55.3

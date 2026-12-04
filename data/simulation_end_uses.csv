@@ -1,0 +1,93 @@
+scenario_id,tool,end_use,fuel,energy_kbtu
+BASE,DesignBuilder,Lighting,Electricity,1168610
+BASE,DesignBuilder,Equipment,Electricity,1402332
+BASE,DesignBuilder,Cooling,Electricity,841399
+BASE,DesignBuilder,Fans,Electricity,934888
+BASE,DesignBuilder,Pumps,Electricity,327211
+BASE,DesignBuilder,Heating,Natural gas,3442500
+BASE,DesignBuilder,Hot water,Natural gas,382500
+ENV-1,DesignBuilder,Lighting,Electricity,1168610
+ENV-1,DesignBuilder,Equipment,Electricity,1402332
+ENV-1,DesignBuilder,Cooling,Electricity,794655
+ENV-1,DesignBuilder,Fans,Electricity,934888
+ENV-1,DesignBuilder,Pumps,Electricity,327211
+ENV-1,DesignBuilder,Heating,Natural gas,2907500
+ENV-1,DesignBuilder,Hot water,Natural gas,382500
+ENV-2,DesignBuilder,Lighting,Electricity,1168610
+ENV-2,DesignBuilder,Equipment,Electricity,1402332
+ENV-2,DesignBuilder,Cooling,Electricity,794655
+ENV-2,DesignBuilder,Fans,Electricity,934888
+ENV-2,DesignBuilder,Pumps,Electricity,327211
+ENV-2,DesignBuilder,Heating,Natural gas,3213500
+ENV-2,DesignBuilder,Hot water,Natural gas,382500
+WIN-1,DesignBuilder,Lighting,Electricity,1168610
+WIN-1,DesignBuilder,Equipment,Electricity,1402332
+WIN-1,DesignBuilder,Cooling,Electricity,701166
+WIN-1,DesignBuilder,Fans,Electricity,934888
+WIN-1,DesignBuilder,Pumps,Electricity,327211
+WIN-1,DesignBuilder,Heating,Natural gas,2830500
+WIN-1,DesignBuilder,Hot water,Natural gas,382500
+WIN-2,DesignBuilder,Lighting,Electricity,1168610
+WIN-2,DesignBuilder,Equipment,Electricity,1402332
+WIN-2,DesignBuilder,Cooling,Electricity,747910
+WIN-2,DesignBuilder,Fans,Electricity,934888
+WIN-2,DesignBuilder,Pumps,Electricity,327211
+WIN-2,DesignBuilder,Heating,Natural gas,3098500
+WIN-2,DesignBuilder,Hot water,Natural gas,382500
+HVAC-1,DesignBuilder,Lighting,Electricity,1168610
+HVAC-1,DesignBuilder,Equipment,Electricity,1402332
+HVAC-1,DesignBuilder,Cooling,Electricity,841399
+HVAC-1,DesignBuilder,Fans,Electricity,934888
+HVAC-1,DesignBuilder,Pumps,Electricity,327211
+HVAC-1,DesignBuilder,Heating,Electricity,654422
+HVAC-1,DesignBuilder,Heating,Natural gas,0
+HVAC-1,DesignBuilder,Hot water,Natural gas,382500
+HVAC-2,DesignBuilder,Lighting,Electricity,1168610
+HVAC-2,DesignBuilder,Equipment,Electricity,1402332
+HVAC-2,DesignBuilder,Cooling,Electricity,841399
+HVAC-2,DesignBuilder,Fans,Electricity,934888
+HVAC-2,DesignBuilder,Pumps,Electricity,327211
+HVAC-2,DesignBuilder,Heating,Natural gas,2907500
+HVAC-2,DesignBuilder,Hot water,Natural gas,382500
+LTG-1,DesignBuilder,Lighting,Electricity,327211
+LTG-1,DesignBuilder,Equipment,Electricity,1402332
+LTG-1,DesignBuilder,Cooling,Electricity,841399
+LTG-1,DesignBuilder,Fans,Electricity,934888
+LTG-1,DesignBuilder,Pumps,Electricity,327211
+LTG-1,DesignBuilder,Heating,Natural gas,3595500
+LTG-1,DesignBuilder,Hot water,Natural gas,382500
+LTG-2,DesignBuilder,Lighting,Electricity,841399
+LTG-2,DesignBuilder,Equipment,Electricity,1402332
+LTG-2,DesignBuilder,Cooling,Electricity,841399
+LTG-2,DesignBuilder,Fans,Electricity,934888
+LTG-2,DesignBuilder,Pumps,Electricity,327211
+LTG-2,DesignBuilder,Heating,Natural gas,3480500
+LTG-2,DesignBuilder,Hot water,Natural gas,382500
+VEN-1,DesignBuilder,Lighting,Electricity,1168610
+VEN-1,DesignBuilder,Equipment,Electricity,1402332
+VEN-1,DesignBuilder,Cooling,Electricity,841399
+VEN-1,DesignBuilder,Fans,Electricity,981632
+VEN-1,DesignBuilder,Pumps,Electricity,327211
+VEN-1,DesignBuilder,Heating,Natural gas,2677500
+VEN-1,DesignBuilder,Hot water,Natural gas,382500
+VEN-2,DesignBuilder,Lighting,Electricity,1168610
+VEN-2,DesignBuilder,Equipment,Electricity,1402332
+VEN-2,DesignBuilder,Cooling,Electricity,841399
+VEN-2,DesignBuilder,Fans,Electricity,747910
+VEN-2,DesignBuilder,Pumps,Electricity,327211
+VEN-2,DesignBuilder,Heating,Natural gas,2983500
+VEN-2,DesignBuilder,Hot water,Natural gas,382500
+CTL-1,DesignBuilder,Lighting,Electricity,1168610
+CTL-1,DesignBuilder,Equipment,Electricity,1402332
+CTL-1,DesignBuilder,Cooling,Electricity,841399
+CTL-1,DesignBuilder,Fans,Electricity,701166
+CTL-1,DesignBuilder,Pumps,Electricity,327211
+CTL-1,DesignBuilder,Heating,Natural gas,3021500
+CTL-1,DesignBuilder,Hot water,Natural gas,382500
+CTL-2,DesignBuilder,Lighting,Electricity,1168610
+CTL-2,DesignBuilder,Equipment,Electricity,1402332
+CTL-2,DesignBuilder,Cooling,Electricity,841399
+CTL-2,DesignBuilder,Fans,Electricity,560933
+CTL-2,DesignBuilder,Pumps,Electricity,327211
+CTL-2,DesignBuilder,Heating,Natural gas,3213500
+CTL-2,DesignBuilder,Hot water,Natural gas,382500

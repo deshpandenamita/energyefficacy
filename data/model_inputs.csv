@@ -1,0 +1,27 @@
+key,category,parameter,unit,DesignBuilder,notes
+engine,Model,Simulation engine,,EnergyPlus (DesignBuilder),SAMPLE - replace with your model's inputs
+weather,Site,Weather file,,Boston Logan TMY3,SAMPLE - replace with your model's inputs
+hdd65,Site,Heating degree days (base 65 F),F-day,5600,SAMPLE - replace with your model's inputs
+gross_floor_area,Geometry,Gross floor area,sf,100000,SAMPLE - replace with your model's inputs
+floors,Geometry,Number of floors,,5,SAMPLE - replace with your model's inputs
+floor_to_floor_ft,Geometry,Floor-to-floor height,ft,13,SAMPLE - replace with your model's inputs
+aspect_ratio,Geometry,Footprint aspect ratio (length / width),,1.5,SAMPLE - replace with your model's inputs
+perimeter_zone_fraction,Geometry,Floor area in perimeter zones,%,40,SAMPLE - replace with your model's inputs
+wwr,Envelope,Window-to-wall ratio,%,40,SAMPLE - replace with your model's inputs
+wall_r,Envelope,Wall assembly R-value,h-ft2-F/Btu,11,SAMPLE - replace with your model's inputs
+roof_r,Envelope,Roof R-value,h-ft2-F/Btu,15,SAMPLE - replace with your model's inputs
+window_u,Envelope,Window U-factor,Btu/h-ft2-F,0.55,SAMPLE - replace with your model's inputs
+window_shgc,Envelope,Window SHGC,,0.4,SAMPLE - replace with your model's inputs
+infiltration_ach,Envelope,Infiltration,ACH,0.4,SAMPLE - replace with your model's inputs
+lpd,Internal loads,Lighting power density,W/sf,1.0,SAMPLE - replace with your model's inputs
+epd,Internal loads,Plug load density,W/sf,0.75,SAMPLE - replace with your model's inputs
+sf_per_person,Internal loads,Occupant density,sf/person,200,SAMPLE - replace with your model's inputs
+hvac_system,HVAC,System type,,VAV with hot-water reheat,SAMPLE - replace with your model's inputs
+boiler_eff,HVAC,Boiler efficiency,%,80,SAMPLE - replace with your model's inputs
+chiller_cop,HVAC,Chiller COP,,5.0,SAMPLE - replace with your model's inputs
+oa_cfm_per_sf,HVAC,Outdoor air rate,cfm/sf,0.15,SAMPLE - replace with your model's inputs
+heating_setpoint_f,HVAC,Heating setpoint (occupied),F,70,SAMPLE - replace with your model's inputs
+cooling_setpoint_f,HVAC,Cooling setpoint (occupied),F,75,SAMPLE - replace with your model's inputs
+occupied_hours_week,Schedules,Occupied hours per week,h,60,SAMPLE - replace with your model's inputs
+lighting_hours_year,Schedules,Full-load lighting hours per year,h,3120,SAMPLE - replace with your model's inputs
+heating_gas_fraction,Calc assumption,Share of gas used for space heating,%,90,SAMPLE - replace with your model's inputs

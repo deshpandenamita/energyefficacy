@@ -1,0 +1,13 @@
+scenario_id,calc_type,new_value,unit,notes
+ENV-1,wall_r,31,h-ft2-F/Btu,Existing R-11 + R-20 continuous insulation
+ENV-2,roof_r,40,h-ft2-F/Btu,New roof R-value
+WIN-1,window_u,0.2,Btu/h-ft2-F,New window U-factor
+WIN-2,window_u,0.3,Btu/h-ft2-F,New window U-factor
+HVAC-1,heat_pump,2.5,seasonal COP,Heat pump seasonal heating COP
+HVAC-2,boiler_eff,95,%,New boiler efficiency
+LTG-1,lpd,0.6,W/sf,New lighting power density
+LTG-2,daylight,30,% of perimeter lighting,Lighting energy saved in perimeter zones
+VEN-1,erv,70,% effectiveness,Heat recovery effectiveness
+VEN-2,dcv,30,% OA reduction,Average outdoor-air reduction from CO2 control
+CTL-1,setback,10,F,Heating setback during unoccupied hours
+CTL-2,none,,,No simple hand calculation - controls tuning depends on the building
