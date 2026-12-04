@@ -108,9 +108,10 @@ TONS_CO2_PER_CAR_YEAR = 4.6
 # Rough Boston commercial prices. Replace with your utility's rates if you have them.
 ELECTRICITY_PRICE_PER_KWH = 0.24   # $ per kWh
 GAS_PRICE_PER_THERM = 1.60         # $ per therm
-# Emission factors. Gas: US EPA, 5.3 kg CO2 per therm. Electricity: approximate
-# New England grid average; replace with the factor your course uses (e.g. BERDO's).
-ELEC_KG_CO2_PER_KWH = 0.29
+# Emission factors. Gas: US EPA, 5.3 kg CO2 per therm. Electricity: the factor implied by
+# BERDO's own reported data (total electricity emissions / total kWh, 2026 disclosure),
+# the same one the citywide EnergyPlus tool uses (data/emission_factors.csv).
+ELEC_KG_CO2_PER_KWH = 0.176
 GAS_KG_CO2_PER_THERM = 5.3
 
 # ---------------------------------------------------------------------------

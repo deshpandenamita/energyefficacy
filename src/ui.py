@@ -48,16 +48,17 @@ def load_data_or_stop():
     st.stop()
 
 
-def add_reference_lines(fig, lines, orientation="v"):
+def add_reference_lines(fig, lines, orientation="v", fmt=".0f"):
     """
     Draw dashed gray reference lines (benchmarks, targets) on a Plotly chart.
     lines: list of (label, value). orientation "v" = vertical, "h" = horizontal.
+    fmt: number format of the value in the label (e.g. ".1f" for 2.4).
     """
     dashes = ["dash", "dot", "dashdot"]
     lines = [(label, value) for label, value in lines if value is not None]
     for i, (label, value) in enumerate(lines):
         style = dict(line_dash=dashes[i % 3], line_color=COLOR_REF, line_width=1.5)
-        text = f"{label}: {value:.0f}"
+        text = f"{label}: {value:{fmt}}"
         if orientation == "v":
             fig.add_vline(x=value, **style)
             # label ABOVE the plot area, stacked so labels never cover bars or each other

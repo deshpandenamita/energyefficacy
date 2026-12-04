@@ -1,0 +1,378 @@
+building_id,building_name,address,gross_floor_area,year_built,site_eui,energy_star_score,elec_kwh,gas_kbtu,steam_kbtu,oil_kbtu,chilled_kbtu,size_class,vintage,vintage_assumed,heating_fuel,archetype,has_district_cooling
+100001,160 170 N Washington St,160 170 N Washington St,275429.0,2014.0,64.1,66.0,3653359.1,5176069.7,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+100003,20 Channel Center St,20 Channel Center St,245591.0,1922.0,48.5,63.0,3489675.9,0.0,0.0,0.0,0.0,large,pre-1980,False,electric,large_pre-1980,False
+100005,24 School St,24 School St,134789.0,1899.0,60.4,76.0,1063201.9,0.0,4514899.0,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+100007,100 High St,100 High St,735221.0,1970.0,38.7,79.0,8342946.8,0.0,0.0,0.0,0.0,large,pre-1980,False,electric,large_pre-1980,False
+100008,90 110 Northern Av,90 110 Northern Av,739098.0,2014.0,58.1,58.0,8607142.9,13515612.8,0.0,43710.0,0.0,large,2004+,False,gas,large_2004+,False
+100009,100 Summer St,100 Summer St,1135045.0,1980.0,57.4,75.0,10962012.1,0.0,27720327.6,0.0,0.0,large,1980-2003,False,steam,large_1980-2003,False
+100014,101 Merrimac St,101 Merrimac St,177291.0,1989.0,39.4,92.0,1466504.4,1978287.4,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+100015,101 Seaport Bl,101 Seaport Bl,765046.0,2013.0,46.1,86.0,6873457.0,11805934.9,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+100016,105-111 Summer St,105-111 Summer St,58306.0,1899.0,84.6,68.0,466462.3,3338610.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100023,98-114 Water St,98-114 Water St,25320.0,1902.0,30.4,92.0,146486.0,269920.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+100028,113 129 Seaport Bl,113 129 Seaport Bl,616838.0,2015.0,43.8,80.0,5417859.8,8499158.0,0.0,62100.0,0.0,large,2004+,False,gas,large_2004+,False
+100035,109-153 Lincoln St,109-153 Lincoln St,138750.0,1899.0,19.3,,13800.0,2634300.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100036,122-130 Brookline Ave,122-130 Brookline Ave,71844.0,1920.0,145.1,,1406538.1,5623999.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100054,152 Hampden St,152 Hampden St,21000.0,1910.0,78.2,,218017.7,898277.4,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+100064,185 Dudley St,185 Dudley St,20152.0,1899.0,71.2,35.0,122554.0,1016000.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+100065,185 Franklin St,185 Franklin St,888512.0,1948.0,35.0,94.0,5502480.0,0.0,12367413.3,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+100076,1000 Massachusetts Ave,1000 Massachusetts Ave,31422.0,1915.0,26.2,95.0,159261.0,278739.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100093,245 Summer St,245 Summer St,906183.0,1974.0,76.2,78.0,13806356.6,21379599.0,0.0,598230.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+100101,262-266 Summer St,262-266 Summer St,58314.0,1899.0,31.2,98.0,347869.3,632374.2,0.0,1680.6,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100104,286-290 Summer St,286-290 Summer St,152185.0,1910.0,43.7,90.0,1127596.0,0.0,0.0,2798212.3,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+100107,280-306 Washington St,280-306 Washington St,248719.0,1899.0,40.2,92.0,1115542.1,6186200.0,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+100111,24-44 Kneeland St,24-44 Kneeland St,20218.0,1899.0,93.3,31.0,289925.0,897300.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+100116,311-319 Summer St,311-319 Summer St,75956.0,1911.0,34.0,,413259.0,1172281.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100147,395-403 Washington St,395-403 Washington St,72036.0,1925.0,20.6,99.0,246212.1,641331.6,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100150,36-44 Broad St,36-44 Broad St,309915.0,1923.0,53.1,74.0,2563745.0,951100.0,6754588.7,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+100151,239-241 A St,239-241 A St,26400.0,1919.0,45.5,,341968.5,35308.1,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+100182,500 Boylston St,500 Boylston St,1011962.0,1987.0,35.3,77.0,10457643.0,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+100183,222 Berkeley St,222 Berkeley St,724575.0,1900.0,38.8,79.0,7162346.9,3655028.9,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+100186,43-65 State St,43-65 State St,1261269.0,1983.0,48.3,83.0,12596570.1,0.0,17887397.7,0.0,0.0,large,1980-2003,False,steam,large_1980-2003,False
+100200,60 Canal St,60 Canal St,49336.0,1899.0,33.0,98.0,102320.0,1278700.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100216,1208R Vfw Pkwy,1208R Vfw Pkwy,34950.0,1980.0,28.7,78.0,294402.5,0.0,0.0,0.0,0.0,medium,1980-2003,False,electric,medium_1980-2003,False
+100218,11-17 East St,11-17 East St,100898.0,1899.0,52.2,84.0,770398.0,2641699.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100226,74 Lawley St,74 Lawley St,43495.0,1935.0,27.2,95.0,258896.6,300745.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100229,75 State St,75 State St,1096823.0,1987.0,29.2,84.0,9394708.0,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+100232,101 Federal St,101 Federal St,939341.0,1987.0,45.8,85.0,11054743.7,0.0,5322967.8,0.0,0.0,large,1980-2003,False,steam,large_1980-2003,False
+100238,801-805 Albany St,801-805 Albany St,47432.0,1910.0,65.2,80.0,479864.0,1454854.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100247,9 Channel Center St,9 Channel Center St,73553.0,1810.0,45.6,76.0,808268.0,598500.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100251,85-99 Berkeley St,85-99 Berkeley St,92708.0,1899.0,43.7,,329575.7,2925764.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100252,960 Massachusetts Ave,960 Massachusetts Ave,97929.0,1920.0,31.4,92.0,844859.0,191496.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100256,99 Chauncy St,99 Chauncy St,116805.0,1910.0,41.6,,498023.0,3164205.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100257,99 Summer St,99 Summer St,331332.0,1986.0,38.8,78.0,2823079.2,3207968.5,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+100265,573-575 Boylston St,573-575 Boylston St,36801.0,1905.0,37.8,64.0,407281.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+100297,178-179 Tremont St,178-179 Tremont St,63096.0,1899.0,82.4,76.0,716760.0,2750400.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100370,21 Custom House St,21 Custom House St,144949.0,1987.0,41.9,73.0,1780294.9,0.0,0.0,0.0,0.0,medium,1980-2003,False,electric,medium_1980-2003,False
+100371,20 Custom House St,20 Custom House St,190451.0,1987.0,46.0,77.0,2565753.9,0.0,0.0,0.0,0.0,medium,1980-2003,False,electric,medium_1980-2003,False
+100372,45 Beacon St,45 Beacon St,20394.0,1899.0,40.9,92.0,76330.3,573342.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+100390,51 Amory St,51 Amory St,3300.0,1899.0,61.0,67.0,4441.9,186300.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+100407,12 Park St,12 Park St,44000.0,1899.0,150.0,10.0,827773.0,3776721.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100419,5 Necco St,5 Necco St,113399.0,1907.0,85.5,51.0,1790336.4,3574471.0,0.0,13110.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100435,333 Summer St,333 Summer St,117801.0,1907.0,35.2,89.0,1205615.0,35483.9,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+100436,801-807 Boylston St,801-807 Boylston St,30954.0,1998.0,95.7,25.0,410670.5,1560999.9,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+100451,143-157 South St,143-157 South St,50305.0,1899.0,42.9,85.0,400365.0,790600.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100454,425 Boylston St,425 Boylston St,31573.0,1989.0,59.3,,513181.0,121273.2,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+100473,727-729 Atlantic Ave,727-729 Atlantic Ave,24348.0,1899.0,17.2,97.0,122797.0,0.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+100553,66-70 Canal St,66-70 Canal St,54893.0,1899.0,55.2,81.0,394640.7,1681087.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100609,369-375 Congress St,369-375 Congress St,65025.0,1918.0,65.8,62.0,244425.0,3443400.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100610,35-37 Wareham St,35-37 Wareham St,21460.0,1900.0,36.7,81.0,21067.0,716228.1,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+100611,38 Plympton St,38 Plympton St,60672.0,1900.0,49.4,69.0,158534.0,2454099.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100627,157 Berkeley St,157 Berkeley St,848712.0,2010.0,30.8,98.0,4828706.8,9644051.2,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+100629,30 Saint James Ave,30 Saint James Ave,522349.0,1959.0,37.9,97.0,3403764.2,8187738.7,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+100645,179-193 South St,179-193 South St,27327.0,1910.0,48.8,84.0,155174.0,18000.0,0.0,785095.8,0.0,small,pre-1980,False,oil,small_pre-1980,False
+100664,239-245 Causeway St,239-245 Causeway St,79470.0,1917.0,29.7,99.0,360125.0,1128299.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100668,1-13 Union St,1-13 Union St,31430.0,1900.0,81.8,11.0,611328.0,486346.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100671,127-133 South St,127-133 South St,47470.0,1899.0,28.2,85.0,392014.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+100686,93-129 Braintree St,93-129 Braintree St,133895.0,1904.0,41.6,96.0,307391.0,4525038.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100725,57-63 Franklin St,57-63 Franklin St,35628.0,1899.0,39.3,70.0,249560.0,547929.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+100761,1 Washington Mall,1 Washington Mall,181088.0,1971.0,62.4,78.0,1477336.9,0.0,6252939.4,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+101210,45 School St,45 School St,114388.0,1899.0,50.5,77.0,981512.0,2427199.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101211,2-22 Boylston St,2-22 Boylston St,106253.0,1925.0,56.1,,982199.0,2612900.3,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101229,251A-261 Huntington Ave,251A-261 Huntington Ave,44900.0,1920.0,88.1,22.0,798554.0,1232500.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101296,180 Alford St,180 Alford St,71820.0,2009.0,12.7,100.0,160085.2,368767.7,0.0,0.0,0.0,medium,2004+,False,gas,medium_2004+,False
+101299,980 Harrison Ave,980 Harrison Ave,566025.0,1920.0,30.5,97.0,3144204.6,6513674.2,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+101321,535-541 Boylston St,535-541 Boylston St,104036.0,1967.0,72.2,68.0,1121694.0,93081.8,3596008.2,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+101322,543-547 Boylston St,543-547 Boylston St,97790.0,1972.0,79.2,61.0,1264400.1,0.0,3429753.2,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+101331,111 Huntington Av,111 Huntington Av,956315.0,2000.0,65.0,78.0,11998886.7,192570.0,21068058.5,0.0,0.0,large,1980-2003,False,steam,large_1980-2003,False
+101332,888 Boylston St,888 Boylston St,375763.0,2015.0,50.2,82.0,3946308.1,5384951.8,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+101334,100 Federal St,100 Federal St,1620278.0,1971.0,61.6,74.0,15294480.9,2645174.2,44920206.6,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+101336,200 Clarendon St,200 Clarendon St,2125599.0,1976.0,95.8,57.0,28747496.7,1322599.9,104232555.4,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+101337,800 Boylston St,800 Boylston St,1518646.0,1961.0,77.4,83.0,21772645.2,2764521.3,40504677.7,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+101342,101 Huntington Ave,101 Huntington Ave,570884.0,1965.0,55.4,84.0,4488754.8,687400.0,15634425.8,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+101346,280 294 Congress St,280 294 Congress St,1061065.0,,53.1,83.0,12261616.7,14499900.5,0.0,0.0,0.0,large,1980-2003,True,gas,large_1980-2003,False
+101353,179 Lincoln St,179 Lincoln St,269135.0,1899.0,39.2,88.0,1952514.7,3888700.4,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+101411,399 Boylston St,399 Boylston St,251328.0,1983.0,54.7,71.0,3882642.9,489809.7,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+101468,45-51 Bromfield St,45-51 Bromfield St,24681.0,1910.0,23.1,81.0,166978.0,0.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+101470,601-607 Boylston St,601-607 Boylston St,49140.0,1960.0,77.4,46.0,745286.0,1259299.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101505,131 Clarendon St,131 Clarendon St,70346.0,1899.0,119.2,27.0,1430764.0,3505296.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101524,655-665 Beacon St,655-665 Beacon St,32000.0,1916.0,63.6,,181336.0,1415896.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101526,62 Thirteenth St,62 Thirteenth St,52823.0,1900.0,32.2,87.0,417925.4,272840.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101599,603-609 E First St,603-609 E First St,62696.0,1910.0,32.0,94.0,226362.0,1236300.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101647,84-98 Canal St,84-98 Canal St,93548.0,1905.0,58.5,73.0,557340.0,3575300.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101654,85 Merrimac St,85 Merrimac St,35784.0,1901.0,92.4,18.0,501145.0,1597300.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101686,31-37 Beach St,31-37 Beach St,73065.0,1910.0,55.2,,605026.0,50600.0,0.0,1918248.1,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+101687,2315-2337 Washington St,2315-2337 Washington St,24072.0,2004.0,70.0,54.0,419129.5,255838.5,0.0,0.0,0.0,small,2004+,False,gas,small_2004+,False
+101730,62-74 Essex St,62-74 Essex St,80775.0,1899.0,37.2,83.0,880494.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+101764,308-316 Congress St,308-316 Congress St,177074.0,1899.0,45.3,,1843120.0,1731099.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101774,733-743 Boylston St,733-743 Boylston St,129528.0,1920.0,45.2,,1274325.8,1510050.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101781,214 Lincoln St,214 Lincoln St,71570.0,1986.0,39.4,,279550.0,1863300.4,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+101783,182-194 Massachusetts Ave,182-194 Massachusetts Ave,32369.0,1920.0,41.4,70.0,393156.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+101784,234-238 Huntington Ave,234-238 Huntington Ave,33607.0,1910.0,92.8,64.0,166021.0,2553400.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101785,69-71 A St,69-71 A St,53545.0,1910.0,39.2,,348387.1,907800.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101891,1 City Hall Plz,1 City Hall Plz,513000.0,1970.0,81.1,54.0,7733201.9,0.0,15243610.1,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+101937,1006-1022 Massachusetts Ave,1006-1022 Massachusetts Ave,195000.0,1920.0,36.6,91.0,1720619.2,1262029.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+101940,110-112 Southampton St,110-112 Southampton St,41229.0,1949.0,51.7,,615934.4,31439.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+102014,170 Hancock St,170 Hancock St,11388.0,1899.0,64.9,62.0,71363.9,495534.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+102151,3-9 Edgewood St,3-9 Edgewood St,20000.0,1999.0,142.3,,245963.2,2007376.3,0.0,0.0,0.0,small,1980-2003,False,gas,small_1980-2003,False
+102157,370 Columbia Rd,370 Columbia Rd,44750.0,1899.0,145.5,9.0,680422.9,4190693.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102171,287-293 Columbus Ave,287-293 Columbus Ave,63360.0,1930.0,46.6,80.0,549629.0,1079827.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102307,1-5 Marina Park Dr,1-5 Marina Park Dr,657253.0,2007.0,49.4,83.0,5409919.1,13987499.9,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+102310,93-101 Arch St,93-101 Arch St,518063.0,1987.0,46.1,71.0,6555290.4,1521677.4,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+102311,1 Liberty Sq,1 Liberty Sq,173600.0,1924.0,29.7,87.0,1510635.8,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+102356,116 Huntington Av,116 Huntington Av,298652.0,1990.0,51.5,78.0,4503819.3,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+102361,138 126 High St,138 126 High St,76315.0,1899.0,67.6,82.0,574431.0,3081696.9,0.0,119370.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102386,155 Seaport Bl,155 Seaport Bl,574794.0,2000.0,90.3,30.0,14649054.2,1930738.9,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+102387,2 Seaport La,2 Seaport La,825467.0,2000.0,42.9,42.0,9816871.9,1887845.0,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+102396,1 Ashburton Pl,1 Ashburton Pl,800000.0,1960.0,101.2,40.0,15153969.3,29252752.5,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+102398,185 Kneeland St,185 Kneeland St,104000.0,1984.0,114.6,15.0,3471223.7,74243.6,0.0,0.0,0.0,medium,1980-2003,False,electric,medium_1980-2003,False
+102489,305 Congress St,305 Congress St,84589.0,2000.0,58.1,69.0,1137677.0,1036700.0,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+102498,75 Constitution Rd,75 Constitution Rd,133682.0,1986.0,56.6,67.0,1734753.0,1641854.0,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+102499,65 Constitution Rd,65 Constitution Rd,36944.0,1986.0,72.8,47.0,532840.0,872109.0,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+102515,15 Court Sq,15 Court Sq,80442.0,1899.0,30.5,97.0,364815.0,1206563.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102535,200 State St,200 State St,403702.0,,53.0,67.0,6276161.6,0.0,0.0,0.0,0.0,large,1980-2003,True,electric,large_1980-2003,False
+102539,1620 Tremont St,1620 Tremont St,236236.0,2002.0,125.6,31.0,7494211.9,4103138.2,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+102540,1 Exeter Plz,1 Exeter Plz,201028.0,1983.0,49.5,72.0,2917664.2,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+102557,466-472 Atlantic Ave,466-472 Atlantic Ave,343688.0,1924.0,26.4,94.0,1662976.1,0.0,3400000.0,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+102622,7-11 Otis St,7-11 Otis St,30000.0,1899.0,46.7,41.0,405548.0,17490.9,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+102642,175 Federal St,175 Federal St,227365.0,1977.0,39.6,78.0,2632703.8,0.0,0.0,25102.2,0.0,large,pre-1980,False,electric,large_pre-1980,False
+102643,64-74 Franklin St,64-74 Franklin St,101249.0,1910.0,47.1,71.0,1396457.7,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+102650,262-268 Washington St,262-268 Washington St,92700.0,1899.0,59.5,93.0,329168.0,400634.5,0.0,3988034.1,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+102651,655 Atlantic Ave,655 Atlantic Ave,1265178.0,1984.0,40.0,83.0,14820444.4,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+102676,295-301 Devonshire St,295-301 Devonshire St,26684.0,1900.0,46.4,48.0,329005.0,114300.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+102696,32-38 Bromfield St,32-38 Bromfield St,51300.0,1899.0,59.5,83.0,54906.3,0.0,2862817.7,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+102711,2296-2306 Washington St,2296-2306 Washington St,202054.0,1900.0,71.6,,2564344.0,5726082.0,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+102745,80 Border St,80 Border St,28372.0,1899.0,34.5,85.0,122696.8,561414.4,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+102768,26-30 West St,26-30 West St,57593.0,1910.0,35.6,,398417.0,692603.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102785,850-852 Summer St,850-852 Summer St,24000.0,1920.0,63.8,72.0,103768.0,0.0,0.0,1177278.0,0.0,small,pre-1980,False,oil,small_pre-1980,False
+102810,24-28 Denby Rd,24-28 Denby Rd,28154.0,1970.0,40.3,96.0,181000.0,516300.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+102881,10 Malcolm X Blvd,10 Malcolm X Blvd,34482.0,1914.0,48.2,78.0,267777.0,749500.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102904,172-180 Federal St,172-180 Federal St,85527.0,1899.0,45.8,64.0,1147217.1,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+102919,132-138 Brookline Ave,132-138 Brookline Ave,25554.0,1960.0,213.2,,705443.0,3042251.7,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+102920,120 Brookline Ave,120 Brookline Ave,22878.0,1920.0,46.1,81.0,164030.0,495600.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+102932,141-149 Dartmouth St,141-149 Dartmouth St,670806.0,2001.0,37.1,80.0,6493496.0,2702146.0,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+102933,25-29 State St,25-29 State St,28821.0,1905.0,69.8,,312588.4,944032.9,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+102934,276-278 Washington St,276-278 Washington St,45841.0,1899.0,62.3,,519463.5,1083665.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102952,44-48 Stillings St,44-48 Stillings St,71000.0,1914.0,62.3,71.0,1059023.9,808134.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+102958,42-60 Federal St,42-60 Federal St,78630.0,1910.0,82.6,,1276516.8,0.0,2138072.7,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+102965,25-55 Court St,25-55 Court St,51570.0,1968.0,97.2,,504537.0,3291500.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103002,465 Medford St,465 Medford St,180096.0,1920.0,42.3,95.0,748967.8,5063527.3,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103016,176-184 High St,176-184 High St,50335.0,1987.0,76.2,70.0,429804.0,2367900.1,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+103028,150 Oliver St,150 Oliver St,1324251.0,1985.0,50.6,69.0,19638959.7,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+103029,90 Oliver St,90 Oliver St,980485.0,1990.0,40.9,85.0,11750973.3,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+103032,19-39 Thomson Pl,19-39 Thomson Pl,109960.0,1910.0,100.4,35.0,1903000.0,4542300.2,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103033,12-56 Thomson Pl,12-56 Thomson Pl,49500.0,1910.0,61.9,84.0,207991.3,2354803.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103034,26-28 Thomson Pl,26-28 Thomson Pl,28500.0,1910.0,63.0,62.0,288837.0,0.0,0.0,809370.0,0.0,small,pre-1980,False,oil,small_pre-1980,False
+103035,30-36 Thomson Pl,30-36 Thomson Pl,46200.0,1910.0,90.8,44.0,443279.0,2682100.2,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103036,44 Thomson Pl,44 Thomson Pl,32384.0,1910.0,212.3,53.0,909360.0,3773699.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103037,11-15 Farnsworth St,11-15 Farnsworth St,45280.0,1910.0,48.2,,262337.0,0.0,0.0,1287816.1,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+103109,86-104 Franklin St,86-104 Franklin St,129655.0,1900.0,45.9,81.0,1154347.9,2013628.6,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103127,130 Northern Av,130 Northern Av,394245.0,2016.0,52.3,85.0,4179532.0,6348513.0,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+103155,2 Constitution Rd,2 Constitution Rd,174000.0,2002.0,106.6,29.0,4294592.0,3897233.3,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+103156,20 City Sq,20 City Sq,41200.0,2002.0,73.5,36.0,803950.0,285908.7,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+103157,845-863 Boylston St,845-863 Boylston St,177474.0,1985.0,42.8,76.0,2225527.0,0.0,0.0,0.0,0.0,medium,1980-2003,False,electric,medium_1980-2003,False
+103163,35-41 Winter St,35-41 Winter St,32910.0,1899.0,35.2,86.0,150153.0,646100.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103164,341 Newbury St,341 Newbury St,48951.0,1925.0,49.6,62.0,702166.0,32100.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+103336,261-289 Huntington Ave,261-289 Huntington Ave,87751.0,1920.0,118.1,38.0,1673723.0,4654999.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103352,48-50 Congress St,48-50 Congress St,179873.0,1910.0,61.8,87.0,930110.0,222965.0,0.0,7711853.7,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+103355,191-199 Friend St,191-199 Friend St,50400.0,1900.0,55.9,70.0,575904.0,851500.0,0.0,2070.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103361,240 Lincoln St,240 Lincoln St,18000.0,2019.0,85.7,18.0,409085.3,146432.2,0.0,0.0,0.0,small,2004+,False,gas,small_2004+,False
+103362,250 Lincoln St,250 Lincoln St,16000.0,2019.0,93.0,32.0,225117.4,719425.8,0.0,0.0,0.0,small,2004+,False,gas,small_2004+,False
+103386,1 Bulfinch Pl,1 Bulfinch Pl,95302.0,1975.0,63.6,47.0,1335051.4,1504876.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103395,392-398 Chestnut Hill Ave,392-398 Chestnut Hill Ave,32020.0,1920.0,80.1,73.0,140932.0,2084400.2,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103487,28 State St,28 State St,705676.0,1968.0,56.0,75.0,11550423.3,0.0,0.0,82841.4,0.0,large,pre-1980,False,electric,large_pre-1980,False
+103588,285-291 Western Ave,285-291 Western Ave,20195.0,1978.0,89.4,,65262.0,1583100.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+103592,1380 Soldiers Field Rd,1380 Soldiers Field Rd,106095.0,1999.0,44.1,92.0,599241.8,2630054.8,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+103620,1295-1299 Boylston St,1295-1299 Boylston St,128090.0,1920.0,129.3,23.0,3906497.7,3234061.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103669,121 High St,121 High St,53178.0,1899.0,40.4,,629040.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+103762,22-40 Chauncy St,22-40 Chauncy St,152958.0,1899.0,33.4,90.0,907779.9,2004000.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103764,55 Summer St,55 Summer St,153361.0,1977.0,50.9,,894170.4,67482.0,4689912.5,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+103767,75-79 Summer St,75-79 Summer St,69449.0,1905.0,58.9,53.0,1000599.0,676033.5,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103770,83-87 Summer St,83-87 Summer St,29094.0,1877.0,102.6,54.0,337982.0,1832707.1,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+103789,100 Hood Park Dr,100 Hood Park Dr,420463.0,1920.0,48.5,92.0,3337639.9,8986823.7,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+103793,75 Hood Park Dr,75 Hood Park Dr,34980.0,1920.0,84.1,30.0,660747.7,685927.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103807,148 State St,148 State St,64500.0,1899.0,71.8,67.0,623114.0,2506619.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103856,1253-1263 Hyde Park Ave,1253-1263 Hyde Park Ave,26648.0,1929.0,86.9,41.0,226255.0,1543117.2,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+103866,100 N Washington St,100 N Washington St,55943.0,1899.0,21.9,,359179.3,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+103869,80 Guest St,80 Guest St,397167.0,2016.0,125.2,,10094138.8,15302925.6,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+103876,74-84 State St,74-84 State St,144024.0,1902.0,37.4,87.0,1187085.0,1342000.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103877,83 Leo M Birmingham Pkwy,83 Leo M Birmingham Pkwy,38758.0,1969.0,85.6,49.0,874112.3,334253.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+103922,23 Dry Dock Ave,23 Dry Dock Ave,809550.0,1918.0,88.6,48.0,13676406.9,25042154.0,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+103930,146-150 Milk St,146-150 Milk St,20628.0,1899.0,39.7,70.0,240223.2,0.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+103940,190-200 Berkeley St,190-200 Berkeley St,1073253.0,1947.0,42.8,90.0,7299500.1,0.0,21046485.6,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+103944,372-378 Stuart St,372-378 Stuart St,149420.0,1899.0,31.8,,573600.0,0.0,2790377.6,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+103966,74-78 Summer St,74-78 Summer St,22755.0,1910.0,67.6,,332994.0,402300.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+103976,65-69R Franklin St,65-69R Franklin St,24000.0,1965.0,62.4,83.0,92390.0,1182900.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+103991,867-871 Boylston St,867-871 Boylston St,29073.0,1910.0,79.6,,476776.0,687004.4,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+103992,92-100 Massachusetts Ave,92-100 Massachusetts Ave,88385.0,1910.0,66.1,45.0,1160384.1,1884100.2,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104007,803 Summer St,803 Summer St,36000.0,1930.0,51.4,79.0,321608.0,753500.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104008,110 K St,110 K St,42002.0,1930.0,44.4,87.0,191735.0,1209599.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104009,7-13 Elkins St,7-13 Elkins St,49242.0,1930.0,40.2,89.0,252883.0,1116099.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104011,60 K St,60 K St,40458.0,1930.0,50.2,76.0,251140.0,1174299.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104012,15 Elkins St,15 Elkins St,37159.0,1930.0,92.9,46.0,407078.0,2063300.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104020,23-25 Kingston St,23-25 Kingston St,29001.0,1899.0,86.0,33.0,410586.0,1092600.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104040,27-35 Harrison Ave,27-35 Harrison Ave,68508.0,1920.0,65.6,,639647.0,0.0,0.0,2312672.9,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+104041,2 Avenue De Lafayette,2 Avenue De Lafayette,615892.0,1900.0,62.6,58.0,11215360.6,287903.2,0.0,0.0,0.0,large,pre-1980,False,electric,large_pre-1980,False
+104055,401 Park Dr,401 Park Dr,1003987.0,1928.0,97.8,35.0,15976527.4,43661598.6,0.0,46368.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+104088,417-423C W Broadway,417-423C W Broadway,59915.0,1910.0,29.5,92.0,398523.0,407200.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104102,1 Lincoln St,1 Lincoln St,1428330.0,2001.0,37.3,69.0,15626623.0,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+104103,322-330 Summer St,322-330 Summer St,130550.0,1910.0,22.3,,435184.0,1420300.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104112,1230-1244 Massachusetts Ave,1230-1244 Massachusetts Ave,22021.0,1940.0,66.6,43.0,217152.0,726000.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104145,19-21 Milk St,19-21 Milk St,26191.0,1899.0,34.8,97.0,127215.0,478074.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104156,2201-2209 Washington St,2201-2209 Washington St,53476.0,1899.0,84.5,57.0,601773.0,2467837.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104209,139-147 W Fourth St,139-147 W Fourth St,32580.0,1910.0,86.3,68.0,324218.3,1704412.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104256,16 West St,16 West St,29000.0,1899.0,79.8,34.0,280921.0,0.0,1355190.0,0.0,0.0,small,pre-1980,False,steam,small_pre-1980,False
+104362,38-44 Newbury St,38-44 Newbury St,50423.0,1920.0,51.3,65.0,395137.0,0.0,1236984.0,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+104376,30-40 Court St,30-40 Court St,110005.0,1914.0,82.1,53.0,962562.0,2177300.0,3569982.7,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+104383,84 Beacon St,84 Beacon St,20625.0,1899.0,231.9,,686424.0,2441058.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104389,326-330 Congress St,326-330 Congress St,36935.0,1899.0,54.4,,528515.0,205600.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104390,313 Congress St,313 Congress St,70118.0,1910.0,54.8,64.0,731200.0,1346300.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104428,107-129 Kingston St,107-129 Kingston St,107890.0,1910.0,53.2,93.0,347702.8,0.0,4552221.2,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+104489,333 Tremont St,333 Tremont St,21702.0,1950.0,14.5,,42640.0,170007.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104498,144 Tremont St,144 Tremont St,42007.0,1915.0,47.3,50.0,449450.0,452229.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104517,75 Arlington St,75 Arlington St,283657.0,1913.0,56.1,83.0,1832178.9,9670361.7,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+104519,10 Saint James Ave,10 Saint James Ave,769482.0,2001.0,37.3,72.0,8419582.5,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+104545,39 First Ave,39 First Ave,98781.0,1866.0,29.9,88.0,693389.0,588509.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104546,1 First Ave,1 First Ave,49247.0,1900.0,47.5,84.0,557640.0,435430.2,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104581,100 110 Guest St,100 110 Guest St,361623.0,2013.0,79.6,60.0,4608883.0,13032800.4,0.0,19251.0,0.0,large,2004+,False,gas,large_2004+,False
+104629,7 Palmer St,7 Palmer St,34360.0,2005.0,51.6,,217421.0,1031300.0,0.0,0.0,0.0,medium,2004+,False,gas,medium_2004+,False
+104638,67 Kemble St,67 Kemble St,56676.0,1899.0,32.2,94.0,264874.7,922476.6,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104659,98 N Washington St,98 N Washington St,88920.0,1899.0,36.8,95.0,572492.0,1322000.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104685,199-215 Norfolk Ave,199-215 Norfolk Ave,22108.0,1925.0,37.1,96.0,56286.0,628300.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104777,160-170 State St,160-170 State St,28453.0,1920.0,107.8,16.0,344543.0,1892700.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104781,1-3 Province St,1-3 Province St,60446.0,1924.0,69.6,88.0,343637.0,0.0,0.0,3036468.9,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+104783,141 Tremont St,141 Tremont St,70291.0,1965.0,63.5,37.0,1305752.1,10706.5,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+104784,23-29 School St,23-29 School St,71928.0,1915.0,57.2,68.0,762717.0,789906.4,719057.6,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104786,10A Post Office Sq,10A Post Office Sq,451947.0,1920.0,51.3,83.0,3960247.0,9687500.1,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+104791,2 Oliver St,2 Oliver St,257823.0,1920.0,26.7,97.0,1426042.1,2012000.1,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+104803,218-230 Congress St,218-230 Congress St,166569.0,1936.0,112.7,79.0,4714623.0,0.0,2683530.5,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+104809,1 Beacon St,1 Beacon St,1279675.0,1973.0,61.5,77.0,9734334.4,1393797.9,44091419.0,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+104886,180 Canal St,180 Canal St,34934.0,1899.0,34.9,84.0,357713.2,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+104891,201 Washington St,201 Washington St,884132.0,1970.0,80.3,65.0,8676642.3,969284.3,40452649.5,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+104892,1 Iron St,1 Iron St,501650.0,2012.0,46.4,76.0,5499080.1,4354328.9,0.0,140616.5,0.0,large,2004+,False,gas,large_2004+,False
+104899,30 Merchants Row,30 Merchants Row,50240.0,1990.0,54.5,77.0,539330.3,898400.0,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+104900,1 Federal St,1 Federal St,1196061.0,1976.0,82.1,70.0,14302047.4,0.0,49420038.6,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+104911,1 Post Office Sq,1 Post Office Sq,1184115.0,1982.0,46.0,74.0,12046294.4,13369891.9,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+104919,322-328 Washington St,322-328 Washington St,38112.0,1899.0,102.2,,529730.0,2088888.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104934,177 Huntington Av,177 Huntington Av,269860.0,1972.0,119.6,33.0,3094193.0,0.0,21701984.2,9465.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+104941,125 Summer St,125 Summer St,644403.0,1987.0,34.0,82.0,6154091.1,883150.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+104967,88 Broad St,88 Broad St,72900.0,1899.0,45.2,83.0,665268.0,0.0,0.0,1027946.6,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+104981,56 Roland St,56 Roland St,119679.0,1930.0,71.9,72.0,1825265.4,2377168.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+104983,52 Roland St,52 Roland St,25690.0,1930.0,64.4,59.0,245863.0,815438.7,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+104984,1 Joy St,1 Joy St,23689.0,1899.0,87.4,91.0,2576.2,2060558.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+105027,16-22 Linden St,16-22 Linden St,71000.0,1940.0,41.8,,404139.0,1590615.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105031,14-24 Federal St,14-24 Federal St,73686.0,1910.0,70.1,66.0,826740.0,2346500.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105032,77-81 Milk St,77-81 Milk St,64879.0,1899.0,93.7,59.0,609317.0,4002500.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105051,50 Redfield St,50 Redfield St,29580.0,1984.0,41.1,85.0,262247.0,321300.0,0.0,0.0,0.0,small,1980-2003,False,gas,small_1980-2003,False
+105062,592-598 Columbia Rd,592-598 Columbia Rd,19864.0,1901.0,40.0,85.0,136213.0,330000.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+105064,20 Eastern Ave,20 Eastern Ave,128524.0,1999.0,37.7,71.0,990555.0,1467800.1,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+105066,50-58 Eastern Ave,50-58 Eastern Ave,43518.0,1899.0,46.3,75.0,467520.0,420700.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105086,125-135 Congress St,125-135 Congress St,51904.0,1910.0,28.2,96.0,364193.4,222306.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105115,207-211 Congress St,207-211 Congress St,86052.0,1930.0,58.7,91.0,650461.6,2828600.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105131,80 Causeway St,80 Causeway St,279494.0,2016.0,69.1,68.0,3096921.4,8622803.3,0.0,121108.8,0.0,large,2004+,False,gas,large_2004+,False
+105132,234-236 Congress St,234-236 Congress St,31752.0,1899.0,62.7,67.0,169525.6,1412353.5,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105156,50 Milk St,50 Milk St,356069.0,1982.0,42.6,88.0,4441794.8,0.0,0.0,21252.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+105159,133-137 Portland St,133-137 Portland St,30487.0,1899.0,90.4,61.0,180315.5,2142100.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105160,141-147 Portland St,141-147 Portland St,22260.0,1899.0,28.2,,103824.0,272406.1,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+105166,155 Federal St,155 Federal St,189905.0,1983.0,39.9,79.0,1843722.8,1292421.0,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+105167,2-14 High St,2-14 High St,127396.0,1920.0,31.7,95.0,469788.0,0.0,2439919.6,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+105169,256-260 Summer St,256-260 Summer St,106871.0,1910.0,42.7,80.0,967123.0,1260711.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105175,35 Electric Ave,35 Electric Ave,41704.0,1955.0,56.1,,140719.0,1860880.5,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105257,695 Truman Pkwy,695 Truman Pkwy,35230.0,1987.0,87.2,59.0,213671.9,2344400.0,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+105258,34-42 Warren St,34-42 Warren St,52508.0,1917.0,26.1,92.0,400939.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+105259,38-42 Everett St,38-42 Everett St,31128.0,1910.0,54.3,55.0,495790.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+105267,15 New Chardon St,15 New Chardon St,166338.0,1968.0,53.0,79.0,1195944.8,4734983.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105302,2-16 Tremont St,2-16 Tremont St,38000.0,1899.0,57.8,82.0,221708.0,35600.0,0.0,1405039.7,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+105335,24 Spice St,24 Spice St,27284.0,1899.0,8.4,100.0,65758.0,5008.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+105444,50 Rowes Whf,50 Rowes Whf,1167195.0,1987.0,59.2,,13779241.5,22036698.9,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+105612,39-47 Newbury St,39-47 Newbury St,41574.0,1920.0,84.1,45.0,468649.0,1580600.1,317604.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105631,2 Drydock Ave,2 Drydock Ave,227683.0,2019.0,49.1,82.0,2338880.2,3199200.0,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+105639,529 Main St,529 Main St,613624.0,1928.0,52.1,78.0,7079293.6,7823227.7,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+105641,45 Milk St,45 Milk St,82925.0,1908.0,47.4,86.0,634279.0,1764399.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105642,209 Columbus Ave,209 Columbus Ave,140516.0,1899.0,57.0,95.0,585788.6,0.0,0.0,6015764.9,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+105643,100 City Hall Plz,100 City Hall Plz,50000.0,1899.0,79.8,45.0,521414.1,2213167.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105692,75 Amory St,75 Amory St,39816.0,1925.0,25.8,98.0,146636.0,526300.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105700,65-85 Kneeland St,65-85 Kneeland St,264832.0,1930.0,63.2,71.0,2032463.0,7247500.1,2544294.9,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+105703,843 Hyde Park Ave,843 Hyde Park Ave,22943.0,1950.0,109.3,10.0,608199.9,433200.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+105712,9-11 Beacon St,9-11 Beacon St,158587.0,1920.0,59.3,84.0,760226.0,6816012.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105713,3 Center Plz,3 Center Plz,979314.0,1966.0,39.9,84.0,6962315.9,15353538.8,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+105800,6-6B Beacon St,6-6B Beacon St,104428.0,1910.0,43.2,98.0,234044.0,3513462.6,0.0,197340.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105807,695 Atlantic Ave,695 Atlantic Ave,186588.0,1899.0,45.3,92.0,1741530.0,2518399.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105819,60 South St,60 South St,320768.0,2007.0,35.3,79.0,3315140.6,0.0,0.0,0.0,0.0,large,2004+,False,electric,large_2004+,False
+105822,431-439 Boylston St,431-439 Boylston St,30210.0,1899.0,99.8,20.0,697899.0,633043.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+105835,11 Fan Pier Bl,11 Fan Pier Bl,832344.0,1900.0,105.9,,15808753.4,34211501.3,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+105878,40-46 Cambridge St,40-46 Cambridge St,27858.0,1910.0,29.5,,96765.4,491831.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+105955,1-1A State St,1-1A State St,69030.0,1920.0,63.4,81.0,328293.0,0.0,0.0,3253074.9,0.0,medium,pre-1980,False,oil,medium_pre-1980,False
+105956,92 State St,92 State St,29360.0,1920.0,82.7,42.0,332737.0,1291872.9,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+105958,217-231 Friend St,217-231 Friend St,67116.0,1905.0,33.2,91.0,452846.0,0.0,681504.4,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+105977,60-70 Temple Pl,60-70 Temple Pl,57306.0,1920.0,37.8,73.0,634114.0,900.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+105978,226-250 Causeway St,226-250 Causeway St,359241.0,1899.0,31.4,96.0,2236150.0,3651700.0,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+105992,441 Stuart St,441 Stuart St,194482.0,1927.0,49.6,82.0,1990133.2,2863499.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106008,268-272 Summer St,268-272 Summer St,76464.0,1899.0,32.1,79.0,718672.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+106009,253 Summer St,253 Summer St,216431.0,1902.0,68.0,71.0,2606386.7,5827629.2,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+106015,91-95 Summer St,91-95 Summer St,24337.0,1987.0,76.7,54.0,305047.0,54300.0,0.0,770316.0,0.0,small,1980-2003,False,oil,small_1980-2003,False
+106016,580 Chelsea St,580 Chelsea St,85774.0,1969.0,55.0,93.0,308820.0,3663367.2,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106041,501 Boylston St,501 Boylston St,727003.0,,56.1,86.0,3851620.0,27628735.3,0.0,0.0,0.0,large,1980-2003,True,gas,large_1980-2003,False
+106042,33 Arch St,33 Arch St,1026359.0,2002.0,34.0,76.0,10224128.0,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+106043,374-382 Congress St,374-382 Congress St,104712.0,1905.0,100.3,52.0,1121115.1,6680581.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106044,33-41 Farnsworth St,33-41 Farnsworth St,104447.0,1908.0,21.4,,653341.0,1000.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+106063,8A-8 Newbury St,8A-8 Newbury St,21422.0,1899.0,53.1,67.0,333294.0,0.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+106072,307-313 W First St,307-313 W First St,25960.0,1920.0,56.8,75.0,199394.5,793400.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+106077,10 Fan Pier Bl,10 Fan Pier Bl,450252.0,2020.0,41.8,83.0,3842594.0,5700800.3,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+106091,28-38 Winter St,28-38 Winter St,103932.0,1972.0,99.2,78.0,1840560.2,4026200.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106092,70 Federal St,70 Federal St,71872.0,1966.0,76.3,38.0,957267.0,0.0,2216603.2,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+106100,125 Nashua St,125 Nashua St,193585.0,1970.0,75.7,64.0,2475341.5,0.0,6213576.0,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+106101,160 Federal St,160 Federal St,398650.0,1999.0,52.4,74.0,4316038.6,6151159.6,0.0,0.0,0.0,large,1980-2003,False,gas,large_1980-2003,False
+106121,77-99 South St,77-99 South St,112500.0,1899.0,80.1,66.0,1261462.9,4709899.6,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106135,7 Congress St,7 Congress St,30430.0,1899.0,59.2,,340501.0,640434.3,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106154,321-325 Summer St,321-325 Summer St,110591.0,1911.0,48.3,83.0,793922.5,2632736.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106170,347-351 Congress St,347-351 Congress St,91520.0,1899.0,52.0,72.0,1096900.0,1012873.8,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106172,310-316 Stuart St,310-316 Stuart St,32570.0,1910.0,51.5,,293624.0,677000.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106183,367-369 Washington St,367-369 Washington St,21280.0,1899.0,44.0,,49089.0,768775.9,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+106245,151 Merrimac St,151 Merrimac St,47040.0,1920.0,54.0,58.0,645863.0,334555.1,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106247,99 High St,99 High St,947148.0,1969.0,48.6,86.0,5481198.9,27331809.1,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+106277,120 Ashford St,120 Ashford St,69877.0,1955.0,123.8,,808517.2,5888920.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106318,609-613 Albany St,609-613 Albany St,35034.0,1991.0,245.1,,1028563.3,5079113.4,0.0,0.0,0.0,medium,1980-2003,False,gas,medium_1980-2003,False
+106320,75 East Newton St,75 East Newton St,178903.0,1910.0,171.1,19.0,2991106.4,0.0,20403109.1,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+106321,744 750 Harrison Av,744 750 Harrison Av,57487.0,1910.0,90.4,60.0,410749.6,0.0,3795785.8,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+106322,715 Albany St,715 Albany St,83098.0,1899.0,57.9,84.0,537221.6,0.0,2974219.3,0.0,0.0,medium,pre-1980,False,steam,medium_pre-1980,False
+106330,125-145 High St,125-145 High St,1942255.0,1989.0,41.2,69.0,23408439.0,127988.4,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+106365,25 New Chardon St,25 New Chardon St,129338.0,1968.0,82.2,66.0,906936.5,7536139.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106401,274-278 Summer St,274-278 Summer St,74406.0,1899.0,66.4,62.0,1449025.5,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+106404,273 Summer St,273 Summer St,176967.0,1910.0,44.1,63.0,2020295.6,915281.4,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106410,227-239 Atlantic Ave,227-239 Atlantic Ave,219552.0,1916.0,104.9,24.0,4796215.6,6668838.9,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+106417,2 Park Plz,2 Park Plz,44800.0,1899.0,57.8,86.0,178603.0,1979299.7,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106418,260 Franklin St,260 Franklin St,405650.0,1983.0,43.7,78.0,5201079.1,0.0,0.0,0.0,0.0,large,1980-2003,False,electric,large_1980-2003,False
+106419,91-99 Causeway St,91-99 Causeway St,44013.0,1920.0,41.5,92.0,432728.1,350500.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106425,225 Franklin St,225 Franklin St,1224759.0,1968.0,50.4,74.0,10353744.8,0.0,26398861.8,0.0,0.0,large,pre-1980,False,steam,large_pre-1980,False
+106428,265 Franklin St,265 Franklin St,413355.0,1983.0,42.2,74.0,3704179.9,0.0,4799879.6,0.0,0.0,large,1980-2003,False,steam,large_1980-2003,False
+106442,120-126 Newbury St,120-126 Newbury St,55478.0,1920.0,42.0,64.0,682800.0,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+106476,24-32 Farnsworth St,24-32 Farnsworth St,78860.0,1915.0,90.3,40.0,740934.5,4593799.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106528,27-43 Wormwood St,27-43 Wormwood St,156510.0,1890.0,24.2,,1108939.1,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+106571,42-46 Charles St,42-46 Charles St,20116.0,2002.0,46.3,,98540.0,596155.0,0.0,0.0,0.0,small,1980-2003,False,gas,small_1980-2003,False
+106618,210-218 Commercial St,210-218 Commercial St,25900.0,1915.0,43.2,65.0,217570.9,377349.4,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+106673,588-622 Washington St,588-622 Washington St,251464.0,1899.0,69.0,76.0,965277.6,76603.0,0.0,13987528.2,0.0,large,pre-1980,False,oil,large_pre-1980,False
+106681,285-297 Summer St,285-297 Summer St,57770.0,1903.0,31.2,87.0,425406.0,350800.0,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False
+106760,2 Liberty Sq,2 Liberty Sq,74573.0,1910.0,45.4,63.0,992334.2,0.0,0.0,0.0,0.0,medium,pre-1980,False,electric,medium_pre-1980,False
+106764,417-435 Washington St,417-435 Washington St,288576.0,1925.0,61.1,,2208082.7,5150899.8,4943323.3,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+106797,364-368 Boylston St,364-368 Boylston St,25830.0,1899.0,46.2,87.0,110233.0,818392.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+106902,20 City Hall Av,20 City Hall Av,7260.0,1899.0,77.8,25.0,165569.6,0.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+106940,300 Frontage Rd,300 Frontage Rd,2488.0,2006.0,153.9,4.0,59132.3,181184.0,0.0,0.0,0.0,small,2004+,False,gas,small_2004+,False
+106946,26 Central Av,26 Central Av,10000.0,1899.0,73.3,60.0,76023.1,473601.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+106949,200 Frontage Rd,200 Frontage Rd,18000.0,1965.0,107.1,15.0,388765.9,194988.0,0.0,406189.2,0.0,small,pre-1980,False,oil,small_pre-1980,False
+106955,315 Western Av,315 Western Av,7316.0,1939.0,63.9,62.0,40038.9,0.0,0.0,330592.8,0.0,small,pre-1980,False,oil,small_pre-1980,False
+106960,2060 Commonwealth Av,2060 Commonwealth Av,2000.0,,80.3,75.0,3445.7,0.0,0.0,148805.4,0.0,small,1980-2003,True,oil,small_1980-2003,False
+106961,Fairview Av,Fairview Av,4600.0,,69.0,72.0,9994.1,0.0,0.0,283355.4,0.0,small,1980-2003,True,oil,small_1980-2003,False
+106962,723 Harvard St,723 Harvard St,10700.0,1900.0,19.2,,0.0,0.0,0.0,205771.8,0.0,small,pre-1980,False,oil,small_pre-1980,False
+107038,Campus_Hawkins Offices,Campus_Hawkins Offices,23408.0,1949.0,48.7,,334197.4,0.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+107147,1325 1345 Boylston St,1325 1345 Boylston St,799063.0,2013.0,54.4,,7421891.3,18115326.1,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+107173,100 Cambridge St,100 Cambridge St,833444.0,,49.7,80.0,10366852.0,6038181.0,0.0,0.0,0.0,large,1980-2003,True,gas,large_1980-2003,False
+107200,381 Chestnut Hill Av,381 Chestnut Hill Av,2624.0,,71.3,,54833.7,0.0,0.0,0.0,0.0,small,1980-2003,True,electric,small_1980-2003,False
+107201,Lagrange St,Lagrange St,4314.0,,46.8,,15490.4,148893.0,0.0,0.0,0.0,small,1980-2003,True,gas,small_1980-2003,False
+107202,Columbia Ci,Columbia Ci,5090.0,,190.5,,178597.2,0.0,0.0,360249.0,0.0,small,1980-2003,True,oil,small_1980-2003,False
+107222,Moon Island Training Campus_#6 Two Story Building,Moon Island Training Campus_#6 Two Story Building,1264.0,1932.0,32.3,,11972.5,0.0,0.0,0.0,0.0,small,pre-1980,False,electric,small_pre-1980,False
+107590,70 Charles St,70 Charles St,23465.0,1899.0,51.7,80.0,276100.0,272000.0,0.0,0.0,0.0,small,pre-1980,False,gas,small_pre-1980,False
+107803,1 Congress St,1 Congress St,1159649.0,1970.0,66.6,,13618062.3,30771698.8,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+107938,42-61 Pier 4 Blvd,42-61 Pier 4 Blvd,683932.0,2018.0,42.3,85.0,6145214.8,7953739.0,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+107955,107955,,645306.0,2018.0,55.7,70.0,8437248.0,6782629.6,0.0,84911.4,0.0,large,2004+,False,gas,large_2004+,False
+108082,76 Central St,76 Central St,28494.0,1999.0,68.2,67.0,225753.0,1171640.0,0.0,0.0,0.0,small,1980-2003,False,gas,small_1980-2003,False
+108085,20 Guest St,20 Guest St,234444.0,,52.9,65.0,3578830.1,196004.9,0.0,0.0,0.0,large,1980-2003,True,electric,large_1980-2003,False
+108125,115 Federal St,115 Federal St,1753492.0,2019.0,41.0,82.0,11803259.6,31673101.9,0.0,31050.0,0.0,large,2004+,False,gas,large_2004+,False
+108126,149 Newbury St,149 Newbury St,43500.0,2021.0,46.9,54.0,598254.0,0.0,0.0,0.0,0.0,medium,2004+,False,electric,medium_2004+,False
+108128,370 Summer St,370 Summer St,777767.0,2021.0,67.7,72.0,9093170.6,21650377.1,0.0,0.0,0.0,large,2004+,False,gas,large_2004+,False
+108165,1001 Boylston St,1001 Boylston St,577036.0,2021.0,36.7,73.0,4864137.0,0.0,4588542.0,0.0,0.0,large,2004+,False,steam,large_2004+,False
+108180,1 Boston Wharf Rd,1 Boston Wharf Rd,957238.0,2021.0,11.0,,3048353.4,0.0,0.0,128229.6,0.0,large,2004+,False,electric,large_2004+,False
+108195,15 Necco St,15 Necco St,345996.0,2021.0,130.7,,9121400.3,30951.6,13055311.9,17250.0,0.0,large,2004+,False,steam,large_2004+,False
+C10002,Massachusetts Avenue,Massachusetts Avenue,750527.0,,127.8,,7919655.1,68798002.4,0.0,95496.0,0.0,large,1980-2003,True,gas,large_1980-2003,False
+C10012,98 Moon Island Road,98 Moon Island Road,4116.0,,132.5,,159782.7,0.0,0.0,0.0,0.0,small,1980-2003,True,electric,small_1980-2003,False
+C10032,643-653 Summer Street,643-653 Summer Street,767210.0,1978.0,71.4,,5665256.0,35469706.5,0.0,0.0,0.0,large,pre-1980,False,gas,large_pre-1980,False
+C10077,564-574 East 1St Street,564-574 East 1St Street,54195.0,1930.0,58.1,,267206.0,2237399.9,0.0,0.0,0.0,medium,pre-1980,False,gas,medium_pre-1980,False

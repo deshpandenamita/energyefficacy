@@ -24,6 +24,7 @@ main_pages = [
     st.Page("views/home.py", title="Home", icon=":material/home:", default=True),
     st.Page("views/check_building.py", title="Check a building", icon=":material/search:"),
     st.Page("views/upgrade_model.py", title="Upgrade the model (3D)", icon=":material/view_in_ar:"),
+    st.Page("views/citywide.py", title="Citywide retrofit tool", icon=":material/map:"),
     st.Page("views/boston_overview.py", title="Boston at a glance", icon=":material/location_city:"),
     st.Page("views/save_energy.py", title="Ways to save energy", icon=":material/savings:"),
     st.Page("views/ask_ai.py", title="Ask a question", icon=":material/chat:"),

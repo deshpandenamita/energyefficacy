@@ -1,0 +1,4 @@
+vintage,year_min,year_max,wall_R_ip,roof_R_ip,window_U_ip,window_SHGC,infiltration_multiplier,lighting_W_per_sf,heating_efficiency,notes
+pre-1980,0,1979,3.0,8.0,0.90,0.60,2.0,1.6,0.70,"Little or no wall insulation, single or early double glazing, fluorescent T12 lighting, older boilers/furnaces. Based on DOE commercial reference buildings (pre-1980 vintage) and ASHRAE 90.1 history. ASSUMPTION - edit if you have better data."
+1980-2003,1980,2003,7.0,15.0,0.60,0.50,1.5,1.3,0.78,"Early energy codes (ASHRAE 90-1980 / 90.1-1989): some insulation, double glazing, T8 lighting. Based on DOE commercial reference buildings (post-1980 vintage). ASSUMPTION - edit if you have better data."
+2004+,2004,2100,13.0,20.0,0.45,0.40,1.0,1.0,0.80,"ASHRAE 90.1-2004 era: DOE commercial reference buildings (new 2004 vintage), which is also the starting EnergyPlus model. ASSUMPTION - edit if you have better data."

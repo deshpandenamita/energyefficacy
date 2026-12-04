@@ -1,0 +1,10 @@
+scenario,label,simulated,wall_R_ip,roof_R_ip,window_U_ip,window_SHGC,infiltration_factor,lighting_W_per_sf,heat_pump,notes
+BASE,Today (no upgrade),yes,,,,,,,no,"The building as it is now."
+WALL,Wall insulation,yes,20,,,,,,no,"Add continuous insulation to the outside walls (total about R-20)."
+ROOF,Roof insulation,yes,,30,,,,,no,"Add roof insulation (about R-30)."
+WIN,New windows,yes,,,0.30,0.38,,,no,"Replace windows with high-performance double glazing (U-0.30)."
+AIR,Air sealing,yes,,,,,0.6,,no,"Seal gaps and cracks: 40% less air leakage."
+LED,LED lighting,yes,,,,,,0.6,no,"LED lighting with controls, 0.6 W per sq ft."
+PKG_EFF,Efficiency package,yes,20,30,0.30,0.38,0.6,0.6,no,"All five efficiency upgrades together, heating fuel unchanged."
+HP,Heat pump only,no,,,,,,,yes,"Replace the boiler/furnace with an air-source heat pump (and a heat-pump water heater). Uses the BASE simulation."
+PKG_ELEC,Electrified package,no,20,30,0.30,0.38,0.6,0.6,yes,"Efficiency package plus heat pump. Uses the PKG_EFF simulation."
